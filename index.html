@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <div class="main">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">Spotify</div>
+            <ul>
+                <li><i class="fas fa-home"></i> Home</li>
+                <li><i class="fas fa-search"></i> Search</li>
+                <li><i class="fas fa-book"></i> Your Library</li>
+            </ul>
+            <div class="playlists">
+                <h3>Playlists</h3>
+                <button class="create-btn">+ Create Playlist</button>
+                <ul id="playlist-list"></ul>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <div class="topbar">
+                <div class="search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="search-input" placeholder="What do you want to play?" />
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Made for You</h2>
+                <div class="cards" id="made-for-you"></div>
+            </div>
+        </div>
+
+        <!-- Player -->
+        <div class="player">
+            <div class="now-playing">
+                <img id="album-art" src="https://picsum.photos/200" alt="album" />
+                <div>
+                    <!-- <div id="song-name">Blinding Lights</div>
+                    <div id="artist-name">The Weeknd</div> -->
+                </div>
+                <i class="fas fa-heart" id="like-btn"></i>
+            </div>
+
+            <div class="controls">
+                <div class="playback-controls">
+                    <i class="fas fa-step-backward" id="prev-btn"></i>
+                    <i class="fas fa-play-circle" id="play-btn"></i>
+                    <i class="fas fa-step-forward" id="next-btn"></i>
+                </div>
+                <div class="progress-container">
+                    <input type="range" id="progress" value="0" max="100" />
+                    <span id="time">0:00 / 3:45</span>
+                </div>
+            </div>
+
+            <div class="volume">
+                <i class="fas fa-volume-up"></i>
+                <input type="range" id="volume-slider" value="80" min="0" max="100" />
+            </div>
+        </div>
+    </div>
+
+    <audio id="audio"></audio>
+    <script src="spotify.js"></script>
+</body>
+
+</html>
